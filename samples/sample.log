@@ -1,0 +1,7 @@
+tiny-ssh-honeypot: [127.0.0.1:54440 => 127.0.0.1:2222]: incoming connection
+tiny-ssh-honeypot: [127.0.0.1:54440 => 127.0.0.1:2222]: SSH error: Protocol timeout (2118)
+tiny-ssh-honeypot: [127.0.0.1:54440 => 127.0.0.1:2222]: connection closed by authenticating user
+tiny-ssh-honeypot: [127.0.0.1:54440 => 127.0.0.1:2222]: closing connection
+tiny-ssh-honeypot: [127.0.0.1:43208 => 127.0.0.1:2222]: incoming connection
+tiny-ssh-honeypot: [127.0.0.1:43208 => 127.0.0.1:2222]: login attempt for user: admin (password: [REDACTED])
+tiny-ssh-honeypot: [127.0.0.1:43208 => 127.0.0.1:2222]: closing connection

@@ -252,3 +252,11 @@ kubectl apply -f tiny-ssh-honeypot.yaml
     </rule>
 </group>
 ```
+
+---
+
+## SSH Honeypot Lab Extension
+
+This fork includes additional local testing documentation and a Python log analyser.
+
+See [LAB.md](LAB.md) for the lab setup, testing instructions, analyser usage, and my contributions.
